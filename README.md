@@ -1,0 +1,1 @@
+This repository contains the raw data files and the script used for analysis associated with the paper, *Virtual reality as an adjunct to Vestibular Rehabilitation therapy in patients with Persistent Postural Perceptual Dizziness: A pilot randomised trial* by Dharsha Petrie, Tjerk Lagrand, Gretta Palmer, David D.G. Palmer, Trevor Russell and Alexander Lehn.
